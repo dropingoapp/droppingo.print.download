@@ -2,7 +2,12 @@
 
 Aplikacja Windows do automatycznego drukowania dokumentów i etykiet z panelu [Droppingo](https://panel.droppingo.app).
 
-Pobierz z zakładki **Releases** jeden z plików:
+Pobierz jeden z plików (zawsze najnowsza wersja):
+
+- [droppingo.print.setup.exe](https://github.com/dropingoapp/droppingo.print.download/releases/latest/download/droppingo.print.setup.exe) — instalator
+- [droppingo.print.exe](https://github.com/dropingoapp/droppingo.print.download/releases/latest/download/droppingo.print.exe) — wersja przenośna
+
+Pełna lista wersji: zakładka **Releases**.
 
 | Plik | Dla kogo |
 |---|---|
